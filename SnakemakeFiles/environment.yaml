@@ -1,0 +1,20 @@
+name: deconvguard
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - snakemake>=7.0
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scanpy
+  - anndata
+  - matplotlib
+  - seaborn
+  - pip
+  - pip:
+      - cell2location
+      - rctd-py
+      - spotlight

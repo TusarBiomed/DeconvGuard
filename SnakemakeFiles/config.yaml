@@ -1,0 +1,14 @@
+data:
+  dlpfc_sample: "151673"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+mvp:
+  methods: ["cell2location", "rctd", "spotlight"]
+  missing_fractions: [0.0, 0.1, 0.3, 0.5]
+  seeds: [42, 43, 44]
+  output_dir: "results/mvp"
+
+metrics:
+  primary: "jsd"
+  secondary: ["spearman_rank", "runtime"]

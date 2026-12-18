@@ -1,0 +1,32 @@
+configfile: "config.yaml"
+
+rule all:
+    input:
+        "results/mvp/metrics_summary.csv"
+
+rule download_dlpfc:
+    output:
+        "data/raw/dlpfc_{sample}/"
+    shell:
+        """
+        mkdir -p {output}
+        echo "Download DLPFC {all.sample} here"
+        """
+
+rule preprocess:
+    input:
+        "data/raw/dlpfc_{sample}/"
+    output:
+        "data/processed/dlpfc_{sample}_spatial.h5ad",
+        "data/processed/dlpfc_{sample}_ref.h5ad"
+    script:
+        "workflows/preprocess.py"
+
+rule run_mvp:
+    input:
+        "data/processed/dlpfc_{sample}_spatial.h5ad",
+        "data/processed/dlpfc_{sample}_ref.h5ad"
+    output:
+        "results/mvp/metrics_summary.csv"
+    script:
+        "scripts/run_mvp.py"
