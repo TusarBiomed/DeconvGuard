@@ -11,38 +11,11 @@
 
 </div>
 
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Research Question](#research-question)
-- [Objectives](#objectives)
-- [Why This Matters](#why-this-matters)
-- [Methodology](#methodology)
-  - [Study Design](#study-design)
-  - [Data](#data)
-  - [Reference Perturbation Framework](#reference-perturbation-framework)
-  - [Deconvolution Methods](#deconvolution-methods)
-  - [Evaluation Metrics](#evaluation-metrics)
-  - [Experimental Matrix](#experimental-matrix)
-  - [Statistical Analysis](#statistical-analysis)
-- [Repository Structure](#repository-structure)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Python Modules](#python-modules)
-- [Output Format](#output-format)
-- [Known Limitations](#known-limitations)
-- [Roadmap](#roadmap)
-- [Citation](#citation)
-- [License](#license)
-- [Contact](#contact)
-
----
+> **Status: This Study is still on progress**
 
 ## Overview
 
-Spatial transcriptomics (ST) technologies such as 10x Visium, Slide-seq, and MERFISH measure gene expression across tissue coordinates, but most platforms do not resolve individual cells. **Cell-type deconvolution** — estimating the proportion of each cell type in a multi-cell spot — has therefore become a standard analytical step. A large and growing ecosystem of deconvolution methods exists, and each new method is typically benchmarked on a small number of datasets with a **complete, well-matched single-cell reference**.
+Spatial transcriptomics (ST) technologies such as 10x Visium, Slide-seq, and MERFISH measure gene expression across tissue coordinates, but most platforms do not resolve individual cells. **Cell-type deconvolution** is estimating the proportion of each cell type in a multi-cell spot and it has become a standard analytical step. A large and growing ecosystem of deconvolution methods exists, and each new method is typically benchmarked on a small number of datasets with a **complete, well-matched single-cell reference**.
 
 In practice, references are rarely ideal. Rare cell types are missing. Reference tissue may differ from the spatial tissue. Batch effects between reference and spatial data are common. When these conditions occur, deconvolution performance can degrade — and, more importantly, **method rankings can change**.
 
